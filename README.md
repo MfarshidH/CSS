@@ -2,7 +2,7 @@
 
 <div align="center">
 
-👋 Hi, I’m Farshid Hosini!
+👋 Hi, I’m Farshid Hosseini!
 
 💻 Computer Engineering Student | Web Development Enthusiast
 
@@ -63,6 +63,6 @@ Here, you can explore my work, follow my progress, and discover different design
 
 Every great developer starts somewhere. This is my journey.
 
-Made with ❤️ by Farshid Hosini
+Made with ❤️ by Farshid Hosseini
 
 </div>
